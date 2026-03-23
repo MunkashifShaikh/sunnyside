@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=, initial-scale=1.0" />
+    <title>animatedLandingPage</title>
+    <!-- <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.css" /> -->
+    <link rel="stylesheet" href="output.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+      rel="stylesheet" />
+  </head>
+  <body>
+    <main
+      class="w-full h-full flex flex-col items-center justify-center relative">
+      <header class="w-full bg-[#3EBFFF] relative h-screen">
+        <nav
+          class="w-full xl:h-[20vh] flex items-center justify-between py-4 relative">
+          <div class="left w-full">
+            <div
+              class="logo text-2xl font-bold text-white sm:pl-10 xl:text-4xl relative pl-6">
+              sunnyside
+            </div>
+          </div>
+          <div class="right w-full h-full relative">
+            <ul
+              class="items-center justify-center gap-8 text-2xl hidden sm:flex">
+              <li
+                class="text-white hover:bg-white hover:text-black hover:rounded-2xl p-2">
+                <a class="" href="/">About</a>
+              </li>
+              <li
+                class="text-white hover:bg-white hover:text-black hover:rounded-2xl p-2">
+                <a class="" href="/">Services</a>
+              </li>
+              <li
+                class="text-white hover:bg-white hover:text-black hover:rounded-2xl p-2">
+                <a class="" href="/">Projects</a>
+              </li>
+              <li
+                class="text-white hover:bg-white hover:text-black hover:rounded-2xl p-2">
+                <a class="" href="/">Contacts</a>
+              </li>
+            </ul>
+            <!-- for mobile -->
+            <div
+              class="hamburger flex items-center justify-end pr-6 relative"
+              w-full
+              h-full>
+              <button
+                class="w-10 h-10 rounded-full flex items-center justify-center sm:hidden hamburger-button z-20">
+                <svg
+                  class="menu z-20"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <line x1="3" y1="12" x2="21" y2="12"></line>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+              </button>
+
+              <div
+                class="hamburger-menu hidden absolute w-full bg-white rounded-lg text-black">
+                <ul class="flex flex-col items-center justify-center">
+                  <li class="text-black"><a href="/">About</a></li>
+                  <li class="text-black"><a href="/">Services</a></li>
+                  <li class="text-black"><a href="/">Projects</a></li>
+                  <li class="text-black"><a href="/">Contacts</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </nav>
+
+        <div class="w-full h-screen flex flex-col items-center justify-evenly">
+          <h1
+            class="text-5xl sm:text-6xl text-white text-center font-bold uppercase z-10 relative sm:bottom-20 sm:tracking-widest heading">
+            we are creatives
+          </h1>
+
+          <svg
+            class="relative z-10 bottom-20 sm:bottom-40 arrowSvg"
+            xmlns="http://www.w3.org/2000/svg"
+            width="36"
+            height="114">
+            <g
+              stroke="#FFF"
+              stroke-width="6"
+              fill="none"
+              fill-rule="evenodd"
+              stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M18 3v100M3 95.484l15 15 15-15" />
+            </g>
+          </svg>
+
+          <div
+            class="w-full flex items-center justify-center absolute bottom-0">
+            <img
+              class="object-cover object-center h-60 sm:h-[65vh]"
+              src="public/santra.png"
+              alt="Santra" />
+          </div>
+        </div>
+      </header>
+
+      <section class="w-full h-full grid grid-cols-1 sm:grid-cols-2 relative">
+        <div
+          class="w-full h-96 sm:w-[50vw] sm:h-[80vh] :bg-white bg-[#FFD301] order-1 sm:order-2 overflow-hidden">
+          <img
+            class="object-center object-cover eggImg"
+            src="public/egg.jpg"
+            alt="" />
+          <!-- <h1 class="">Transform your brand</h1>
+          <p class="">
+            We are a full-service creative agency specializing in helping brands
+            grow fast. Engage your clients through compelling visuals that do
+            most of the marketing for you.
+          </p>
+          <h3 class="">Learn more</h3> -->
+        </div>
+        <div
+          class="w-full h-96 sm:w-[50vw] sm:h-[80vh] :bg-[#FFD301] 2 bg-white flex flex-col justify-evenly items-center flex-wrap order-2 sm:order-1 p-8">
+          <div
+            class="text1 flex flex-col items-center justify-evenly gap-6 sm:w-[70%]">
+            <h1 class="text-4xl font-bold text-center sm:text-6xl">
+              Transform your brand
+            </h1>
+            <p class="text-center opacity-30 sm:text-xl">
+              We are a full-service creative agency specializing in helping
+              brands grow fast. Engage your clients through compelling visuals
+              that do most of the marketing for you.
+            </p>
+            <h3
+              class="font-bold text-2xl underline decoration-amber-200 decoration-[5px] hover:decoration-amber-400">
+              Learn more
+            </h3>
+          </div>
+        </div>
+        <div
+          class="w-full h-96 sm:w-[50vw] sm:h-[80vh] 3 bg-[#FF7062] order-3 overflow-hidden">
+          <img
+            class="object-cover object-center cupImg"
+            src="public/cup.jpg"
+            alt="" />
+        </div>
+        <div
+          class="w-full h-96 sm:w-[50vw] sm:h-[80vh] 4 bg-white flex flex-col items-center justify-evenly order-4 p-4">
+          <div
+            class="text2 flex flex-col items-center justify-evenly gap-6 sm:w-[70%]">
+            <h1 class="text-4xl font-bold text-center sm:text-6xl">
+              Stand out to the right audience
+            </h1>
+            <p class="text-center opacity-30 sm:text-xl">
+              Using a collaborative formula of designers, researchers,
+              photographers, videographers, and copywriters, we’ll build and
+              extend your brand in digital places.
+            </p>
+            <h3
+              class="ont-bold text-2xl underline decoration-[#FED3D0] decoration-[5px] hover:decoration-[#FE9487]">
+              Learn more
+            </h3>
+          </div>
+        </div>
+        <div
+          class="w-full h-96 sm:w-[50vw] sm:h-[80vh] 5 bg-[#9DDCD1] flex flex-col items-center justify-evenly relative order-5 p-8">
+          <img
+            class="object-cover object-center"
+            src="public/cherry.png"
+            alt="" />
+          <div
+            class="text3 flex flex-col absolute mt-48 items-center flex-wrap w-96">
+            <h1
+              class="text-4xl font-bold text-center top-52 sm:top-96 sm:text-5xl text-[#25564B]">
+              Graphic Design
+            </h1>
+            <p class="text-center pb-8 bg-[] bottom-0 z-20 mt-5">
+              Great design makes you memorable. We deliver artwork that
+              underscores your brand message and captures potential clients’
+              attention.
+            </p>
+          </div>
+        </div>
+        <div
+          class="w-full h-96 sm:w-[50vw] sm:h-[80vh] 6 bg-[#59C7FC] relative flex flex-col items-center order-6 p-8">
+          <img
+            class="object-cover object-center rounded-full"
+            src="public/santra3.png"
+            alt="" />
+          <div
+            class="text4 flex flex-col absolute mt-48 items-center justify-evenly sm:mt-72 flex-wrap w-80">
+            <h1
+              class="text-4xl font-bold text-center top-56 sm:top-[40rem] sm:text-5xl text-[#1E5A75]">
+              Photography
+            </h1>
+            <p class="text-center pb-8 bottom-0 z-20 mt-5">
+              Increase your credibility by getting the most stunning,
+              high-quality photos that improve your business image.
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- section2 -->
+      <h1
+        class="text-2xl text-center font-bold mt-16 text-[#A7ABAE] sm:tracking-widest uppercase">
+        Client Testimonials
+      </h1>
+      <section
+        class="section2 w-full h-auto bg-white relative gap-6 my-12 p-8 overflow-hidden sm:flex sm:items-center sm:justify-evenly">
+        <div
+          class="flex flex-col items-center justify-evenly sm:w-[25%] sm:gap-8 gap-4 Divs">
+          <img
+            class="object-center object-cover rounded-full mt-4 w-24"
+            src="public/person1.jpg"
+            alt="" />
+          <p class="text-center">
+            We put our trust in Sunnyside and they delivered, making sure our
+            needs were met and deadlines were always hit.
+          </p>
+          <h3 class="font-bold">Emily R.</h3>
+          <span class="opacity-30">Marketing Director</span>
+        </div>
+        <div
+          class="flex flex-col items-center justify-evenly sm:w-[25%] sm:gap-8 gap-4 Divs">
+          <img
+            class="object-center object-cover rounded-full mt-4 w-24"
+            src="public/person2.jpg"
+            alt="" />
+          <p class="text-center">
+            Sunnyside’s enthusiasm coupled with their keen interest in our
+            brand’s success made it a satisfying and enjoyable experience.
+          </p>
+          <h3 class="font-bold">Thomas S.</h3>
+          <span class="opacity-30">Chief Operating Officer</span>
+        </div>
+        <div
+          class="flex flex-col items-center justify-evenly sm:w-[25%] sm:gap-8 gap-4 Divs">
+          <img
+            class="object-center object-cover rounded-full mt-4 w-24"
+            src="public/person3.jpg"
+            alt="" />
+          <p class="text-center">
+            Incredible end result! Our sales increased over 400% when we worked
+            with Sunnyside. Highly recommended!
+          </p>
+          <h3 class="font-bold">Jennie F.</h3>
+          <span class="opacity-30">Business Owner</span>
+        </div>
+      </section>
+
+      <!-- section3 -->
+      <section
+        class="section3 w-full bg-white h-full grid grid-cols-2 sm:grid-cols-4 overflow-hidden">
+        <img class="w-full h-full galleryImg" src="public/bottle.jpg" alt="" />
+        <img class="w-full h-full galleryImg" src="public/santra2.jpg" alt="" />
+        <img class="w-full h-full galleryImg" src="public/cone.jpg" alt="" />
+        <img class="w-full h-full galleryImg" src="public/block.jpg" alt="" />
+      </section>
+
+      <footer
+        class="w-full h-[70vh] bg-[#91D4C6] p-12 sm:p-24 flex flex-col items-center justify-evenly">
+        <h1 class="text-3xl text-center font-bold text-[#25564B] sm:text-5xl">
+          sunnyside
+        </h1>
+        <ul
+          class="items-center justify-center gap-4 text-2xl flex pt-8 sm:gap-20 sm:w-full">
+          <li class="text-[#4E867A] hover:text-[#D8F0EB] hover:rounded-2xl p-2">
+            <a class="" href="/">About</a>
+          </li>
+          <li class="text-[#4E867A] hover:text-[#D8F0EB] hover:rounded-2xl p-2">
+            <a class="" href="/">Services</a>
+          </li>
+          <li class="text-[#4E867A] hover:text-[#D8F0EB] hover:rounded-2xl p-2">
+            <a class="" href="/">Projects</a>
+          </li>
+        </ul>
+        <div
+          class="icons w-full h-40 flex items-center justify-evenly sm:justify-center sm:gap-8">
+          <a
+            class="text-emerald-800 hover:text-[#D8F0EB]"
+            href="https://facebook.com"
+            target="_blank"
+            rel="noopener">
+            <i class="ri-facebook-fill text-2xl sm:text-3xl"></i>
+          </a>
+          <a
+            class="text-emerald-800 hover:text-[#D8F0EB]"
+            href="https://instagram.com"
+            target="_blank"
+            rel="noopener">
+            <i class="ri-instagram-fill text-2xl sm:text-3xl"></i>
+          </a>
+          <a
+            class="text-emerald-800 hover:text-[#D8F0EB]"
+            href="https://pinterest.com"
+            target="_blank"
+            rel="noopener">
+            <i class="ri-pinterest-fill text-2xl sm:text-3xl"></i>
+          </a>
+          <a
+            class="text-emerald-800 hover:text-[#D8F0EB]"
+            href="https://github.com"
+            target="_blank"
+            rel="noopener">
+            <i class="ri-github-fill text-2xl sm:text-3xl"></i>
+          </a>
+          <a
+            class="text-emerald-800 hover:text-[#D8F0EB]"
+            href="https://twitter.com"
+            target="_blank"
+            rel="noopener">
+            <i class="ri-twitter-fill text-2xl sm:text-3xl"></i>
+          </a>
+          <a
+            class="text-emerald-800 hover:text-[#D8F0EB]"
+            href="https://codepen.io"
+            target="_blank"
+            rel="noopener">
+            <i class="ri-codepen-fill text-2xl sm:text-3xl"></i>
+          </a>
+        </div>
+      </footer>
+    </main>
+
+    <!-- <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.js"></script> -->
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+      integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"
+      integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"></script>
+    <script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
